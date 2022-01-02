@@ -259,3 +259,32 @@ actions to the spawner:
   - **Mouse Scroll Down:** Scale Down the object by 10% its own scale.
 
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/Help.png" width="720">
+
+# Notes
+
+There are some notes worth mentioning about **OSS**.
+
+* **OSS** comes with some basic content from the Unreal
+Engine’s starter content. All the content used for showcase in the
+documentation, the [**Test
+Demo**](https://drive.google.com/drive/folders/1DDVCAvaxqMjmEbL2gzoFELyp1QZ0uPri?usp=sharing)
+and the [**showcase videos**](https://youtu.be/_YxQsnvmYAM) are not
+included. All those assets are available for free on [**The megascan
+contents**](https://www.unrealengine.com/marketplace/en-US/content-cat/assets/megascans).
+
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan1.png">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan1.png">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan1.png">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan1.png">
+
+![image](OSSImages/megascan2.png)
+
+![image](OSSImages/megascan3.png)
+
+![image](OSSImages/megascan4.png)
+
+* **OSS** comes with two maps for two different use cases. The
+**TestMap** is used in case we would like the spawner to be the
+immediate level editor. Whereas the **ExampleMap** is in case we
+integrate the spawner to a Third Person game and interact with the
+level.
