@@ -1,5 +1,9 @@
 # Welcome to the ObjectsSpawnerSystemDoc wiki!
 
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/CoverDocOSS.png">
+</p>
+
 # Summary
 
 Objects Spawner System, aka OSS, is an Unreal Engine content that allows
@@ -11,6 +15,10 @@ from them. OSS uses **Hierarchical Instanced Meshes** to reduce the
 number of draw calls made by the meshes. With OSS, you can save your
 scene and you can also load your previous ones.
 
+<p align="center">
+  <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/OSS-Logo.png">
+</p>
+
 
 # Introduction
 
@@ -21,9 +29,13 @@ again and load previous levels.
 
 Example of a base level that can be designed to be a more complex one:
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/EmptyLevel.png" width="720">
+</p>
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/Example1.png" width="720">
+</p>
 
 
 # Getting Started
@@ -63,7 +75,9 @@ The content includes two example maps:
 **OSS** comes with mainly two actors: the **BP\_Spawner** and the
 **BP\_Pawn**.
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/ContentBrowser.png" width="720">
+</p>
 
 The **BP\_Spawner** is the actor in charge of accomplishing the major
 work. THis actor, takes the list of meshes and creates the different
@@ -83,7 +97,9 @@ The second variable you may want to adjust, is the **Show UI**. It’s a
 Boolean that decides whether or not to show the **user interface** at
 the beginning.
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/ListOfmeshes.png" width="720">
+</p>
 
 You can also fill the list of meshes at run-time and update the Spawner
 and the user interface. For example, in the level **ExampleMap**, the
@@ -118,7 +134,9 @@ to:
 
   - Set the mesh’s **Collision Presets** to **Block All**.
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/Collisions.png" width="720">
+</p>
 
 ### Adjusting materials
 
@@ -126,7 +144,9 @@ Sometimes, when you add instances to your scene using **OSS**, you may
 notice that your meshes are without any materials as you can see in this
 example:
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/NoShader.png" width="720">
+</p>
 
 
 This means that your mesh material is not adjusted to be working with
@@ -144,7 +164,9 @@ is:
 
   - Apply and Save your material
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/MaterialEditor.png" width="720">
+</p>
 
 ## Using OSS
 
@@ -154,7 +176,9 @@ arrow will appear at the view-port left edge.
 Once you click on the arrow, the main menu containing the different
 usage modes will appear.
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/MainMenu.png" width="720">
+</p>
 
 ### Add instances mode
 
@@ -173,9 +197,13 @@ In this mode you can:
   - Scale up and down your mesh by a scale factor of 0.1. (Scaling is by
     a percentage of the selected mesh)
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/AddInstances.png" width="720">
+</p>
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/AddInstance.gif" width="720"/>
+</p>
 
 ### Delete instances mode
 
@@ -184,16 +212,22 @@ delete an object, you need to click on it using your mouse. You will
 notice a small sphere of a **1 cm** radius. This sphere is displayed to
 be sure that we detect the wanted instance.
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/DeleteInstances.png" width="720">
+</p>
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/DeleteInstance.gif" width="720"/>
+</p>
 
 ### Save/Load mode
 
 This mode allows you to save your edited levels and load previous saved
 ones.
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/SaveLoadMenu.png" width="720">
+</p>
 
 #### Save levels
 
@@ -258,7 +292,9 @@ actions to the spawner:
 
   - **Mouse Scroll Down:** Scale Down the object by 10% its own scale.
 
+<p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/Help.png" width="720">
+</p>
 
 # Notes
 
@@ -272,16 +308,12 @@ and the [**showcase videos**](https://youtu.be/_YxQsnvmYAM) are not
 included. All those assets are available for free on [**The megascan
 contents**](https://www.unrealengine.com/marketplace/en-US/content-cat/assets/megascans).
 
-<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan1.png">
-<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan1.png">
-<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan1.png">
-<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan1.png">
-
-![image](OSSImages/megascan2.png)
-
-![image](OSSImages/megascan3.png)
-
-![image](OSSImages/megascan4.png)
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan1.jpg" width="480">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan2.png" width="480">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan3.png" width="480">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan4.png" width="480">
+</p>
 
 * **OSS** comes with two maps for two different use cases. The
 **TestMap** is used in case we would like the spawner to be the
