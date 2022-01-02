@@ -309,10 +309,11 @@ included. All those assets are available for free on [**The megascan
 contents**](https://www.unrealengine.com/marketplace/en-US/content-cat/assets/megascans).
 
 <p align="center">
-<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan1.jpg" width="480">
-<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan2.png" width="480">
-<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan3.png" width="480">
-<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan4.png" width="480">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan1.jpg" width="360">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan2.png" width="360">
+
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan3.png" width="360">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/megascan4.png" width="360">
 </p>
 
 * **OSS** comes with two maps for two different use cases. The
