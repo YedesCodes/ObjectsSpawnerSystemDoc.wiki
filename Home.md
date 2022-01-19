@@ -7,10 +7,10 @@
 # Summary
 
 Objects Spawner System, aka OSS, is an Unreal Engine content that allows
-the end-user to place meshes at runtime using the mouse cursor, delete
-unwanted objects that had been spawned, save scenes and load previously
-saved ones. OSS can spawn unlimited types of meshes, all you need to do
-is create your list of meshes and it will produce its proper components
+the end-user to place meshes and blueprint actors at runtime using the mouse cursor, delete
+unwanted objects that had been spawned, edit the spawned objects, save scenes and load previously
+saved ones. OSS can spawn unlimited types of meshes and blueprint actors, all you need to do
+is create your list of meshes and your list of actors and it will produce its proper components
 from them. OSS uses **Hierarchical Instanced Meshes** to reduce the
 number of draw calls made by the meshes. With OSS, you can save your
 scene and you can also load your previous ones.
@@ -48,6 +48,8 @@ The [**video**](https://youtu.be/Mi1JrY0QAmg) will show you how to:
 
   - Create your list of meshes.
 
+  - Create your list of actors.
+
   - Add instances of objects to the scene.
 
   - Save your level to a save slot
@@ -55,6 +57,8 @@ The [**video**](https://youtu.be/Mi1JrY0QAmg) will show you how to:
   - Load your saved level.
 
   - Remove instances from the level.
+
+  - Select and edit already spawned instances.
 
 The content includes two example maps:
 
@@ -80,8 +84,9 @@ The content includes two example maps:
 </p>
 
 The **BP\_Spawner** is the actor in charge of accomplishing the major
-work. THis actor, takes the list of meshes and creates the different
-components used to spawn instances with all the projections from the 2D
+work. This actor, takes the list of meshes and creates the different
+components used to spawn static instances and takes a list of blueprint
+classes that can be spawned as actors with all the projections from the 2D
 to the 3D environment.
 
 The **BP\_Pawn** is the default pawn used by the game mode in the level
@@ -91,8 +96,8 @@ mouse or the keyboard and signals the **BP\_Spawner** to do the work.
 ## Setting up the actors
 
 You would need to place the **BP\_Spawner** in the scene. Then, you
-would have to fill the parameter **Static Meshes** which contains the
-list of meshes you would want to use to edit your scene.  
+would have to fill the parameters **Static Meshes** and **Blueprints to spawn** which contain the
+list of meshes and the list of actors you would want to use to edit your scene.  
 The second variable you may want to adjust, is the **Show UI**. It’s a
 Boolean that decides whether or not to show the **user interface** at
 the beginning.
@@ -101,7 +106,7 @@ the beginning.
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/ListOfmeshes.png" width="720">
 </p>
 
-You can also fill the list of meshes at run-time and update the Spawner
+You can also fill these parameters at run-time and update the Spawner
 and the user interface. For example, in the level **ExampleMap**, the
 third person character is the one who spawns the **BP\_Spawner and the
 BP\_PawnExample** and then fills their lists of meshes using his own
@@ -168,6 +173,16 @@ is:
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/MaterialEditor.png" width="720">
 </p>
 
+## Using blueprints with OSS
+
+You can spawn blueprints using OSS. All you need to do is create your blueprint class
+and add it to your **Blueprints to spawn** in the spawner parameters.
+You can add as many meshes as you want in you blueprint.
+The only mesh components that are taken into account are:
+
+* Static Mesh Component
+* Skeletal Mesh Component
+
 ## Using OSS
 
 Once everything is set up, you can now use **OSS**.  
@@ -182,20 +197,22 @@ usage modes will appear.
 
 ### Add instances mode
 
-In this mode you will be able to add objects to your scene. When you are
-in this mode, a list containing all your meshes will appear on the
-right. You can select your mesh from this list.  
+In this mode you will be able to add objects to your scene (Meshes and Blueprint actors). When you are
+in this mode, a list containing all your meshes will appear on the top
+right corner. You can select your mesh from this list.
+A blueprint tab also is available and shows you the list of the blueprint actors
+that can be spawned.
 Use your mouse to choose where you want to add the selected object. A
-yellow object with the shape of your selected mesh will appear to show
+yellow object with the shape of your selected one will appear to show
 you exactly where and how your object will appear on the scene.  
 In this mode you can:
 
-  - Select a mesh from the mesh list
+  - Select a mesh or an actor from the desired list
 
-  - Rotate your mesh clockwise and counter-clockwise by an angle of 15°
+  - Rotate your object clockwise and counter-clockwise by an angle of 15°
 
-  - Scale up and down your mesh by a scale factor of 0.1. (Scaling is by
-    a percentage of the selected mesh)
+  - Scale up and down your object by a scale factor of 0.1. (Scaling is by
+    a percentage of the selected object)
 
 <p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/AddInstances.png" width="720">
@@ -205,9 +222,17 @@ In this mode you can:
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/AddInstance.gif" width="720"/>
 </p>
 
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/AddBlueprint.png" width="720">
+</p>
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/AddBlueprint.gif" width="720"/>
+</p>
+
 ### Delete instances mode
 
-In this mode you will be able to delete one added instance at a time. To
+In this mode you will be able to delete one added object at a time. To
 delete an object, you need to click on it using your mouse. You will
 notice a small sphere of a **1 cm** radius. This sphere is displayed to
 be sure that we detect the wanted instance.
@@ -218,6 +243,22 @@ be sure that we detect the wanted instance.
 
 <p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/DeleteInstance.gif" width="720"/>
+</p>
+
+### Edit instances mode
+
+In this mode you will be able to select one added object at a time. To
+select an object, you need to click on it using your mouse. The selected
+object will be outlined following the mesh wireframe.
+A transform widget will appear at the bottom right corner. With it you can
+edit the object location, rotation and scale at runtime.
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/EditInstance.png" width="720">
+</p>
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/EditInstance.gif" width="720"/>
 </p>
 
 ### Save/Load mode
@@ -254,9 +295,9 @@ You can load your saved levels by clicking on the **Load** button of the
 wanted slot.  
 When loading a scene, your actual level will be lost forever. All
 instances will be removed and the ones from the save slot will be placed
-instead. Also, if the saved slot has meshes that are not included in
+instead. Also, if the saved slot has objects that are not included in
 your current mesh list, these ones will be added to your list so you can
-add and remove instances of that type of mesh.  
+add and remove instances of that type of object.  
 Remember, even if you stop the game then re-run it, you can still load
 your levels (as long as the .sav files exist).
 
