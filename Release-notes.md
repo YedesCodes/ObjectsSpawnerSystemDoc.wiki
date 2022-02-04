@@ -13,6 +13,6 @@
 * Several modes created.
 * Add instance mode : be able to add objects to the scene.
 * Delete instances mode : be able to remove objects from the scene.
-* Save scenes to an extern file.
+* Save scenes to an external file.
 * Load saved scenes from saved data.
 * Two example maps to show two different use cases. 
