@@ -60,6 +60,8 @@ The [**video**](https://youtu.be/Mi1JrY0QAmg) will show you how to:
 
   - Select and edit already spawned instances.
 
+This [**video**](https://youtu.be/hMpEfgUrQLY) will show you how to spawn static meshes and actors to transform your simple level to a lively one.
+
 The content includes two example maps:
 
   - [**TestMap**](https://youtu.be/Mi1JrY0QAmg) : A basic map with a
@@ -233,9 +235,7 @@ In this mode you can:
 ### Delete instances mode
 
 In this mode you will be able to delete one added object at a time. To
-delete an object, you need to click on it using your mouse. You will
-notice a small sphere of a **1 cm** radius. This sphere is displayed to
-be sure that we detect the wanted instance.
+delete an object, you need to click on it using your mouse.
 
 <p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/DeleteInstances.png" width="720">
