@@ -345,7 +345,7 @@ There are some notes worth mentioning about **OSS**.
 Engine’s starter content. All the content used for showcase in the
 documentation, the [**Test
 Demo**](https://drive.google.com/drive/folders/1DDVCAvaxqMjmEbL2gzoFELyp1QZ0uPri?usp=sharing)
-and the [**showcase videos**](https://youtu.be/_YxQsnvmYAM) are not
+and the [**showcase videos**](https://www.youtube.com/playlist?list=PLLxFKtGWnRFXQtEcALHTUlJ9p9I_wLFLz) are not
 included. All those assets are available for free on [**The megascan
 contents**](https://www.unrealengine.com/marketplace/en-US/content-cat/assets/megascans).
 
