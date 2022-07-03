@@ -1,5 +1,11 @@
 # Release notes
 
+## Version 1.2
+* Add new mode: Foliage mode to allow users to spawn multiple instances at a the same time
+* Add foliage tab to edit the foliage settings
+* Compatibility with Unreal Engine 5.0
+* Optimize the existing code
+
 ## Version 1.1
 
 * Add new mode : Edit instances to allow users to select an object.
