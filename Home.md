@@ -204,7 +204,11 @@ in this mode, a list containing all your meshes will appear on the top
 right corner. You can select your mesh from this list.
 A blueprint tab also is available and shows you the list of the blueprint actors
 that can be spawned.
-Use your mouse to choose where you want to add the selected object. A
+You can choose to add single instances at a time or multiple ones using the foliage feature.
+
+#### Single instance mode
+
+It is the default mode. Use your mouse to choose where you want to add the selected object. A
 yellow object with the shape of your selected one will appear to show
 you exactly where and how your object will appear on the scene.  
 In this mode you can:
@@ -232,6 +236,79 @@ In this mode you can:
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/AddBlueprint.gif" width="720"/>
 </p>
 
+#### Multiple instances mode (foliage mode)
+
+In this mode you can spawn multiple instances at a time in a specific area.
+This mode has multiple settings that cat be adjusted via the foliage tab.
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/FoliageTab.png" width="720"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/FoliageTab.gif" width="720"/>
+</p>
+
+Using this you can edit the following settings:
+
+* **Spawn single or multiple instances**
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/SingleOrMultipleInstances.png" width="128"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/SingleOrMultipleInstances.gif" width="720"/>
+</p>
+
+* **Set the foliage scale variation**
+
+This option allows to spawn instances with different scales.
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/FoliageRandomScale.png" width="64"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/FoliageSize.gif" width="720"/>
+</p>
+
+* **Sets the foliage density**
+
+This option allows to adjust the number of instances to be spawned. The minimum number of instances is 1 and the maximum number depends on the size of the mesh to be spawned. Two meshes with two different sizes will have different maximum number of instances to be spawned in the same surface.
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/FoliageDensity.png" width="64"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/FoliageDensity.gif" width="720"/>
+</p>
+
+* **Sets the brush size that defines the area in which meshes will be spawned**
+
+This option allows to set the size of the brush that defines the area in which instances will be spawned.
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/FoliageBrushSize.png" width="64"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/FoliageBrushSize.gif" width="720"/>
+</p>
+
+* **Align instance to the plane normal**
+
+This option allows to choose whether to align the instance to the plane's normal vector or not.
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/FoliageAlignToNormal.png" width="128"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/FoliageAlignToNormal.gif" width="720"/>
+</p>
+
 ### Delete instances mode
 
 In this mode you will be able to delete one added object at a time. To
@@ -243,6 +320,16 @@ delete an object, you need to click on it using your mouse.
 
 <p align="center">
 <img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/DeleteInstance.gif" width="720"/>
+</p>
+
+You can also remove all instances spawned using the **Clear all** button from the foliage tab.
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/ClearAll.png" width="64"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/AhmedAzizYedes/ObjectsSpawnerSystemDoc/blob/main/OSSImages/ClearAll.gif" width="720"/>
 </p>
 
 ### Edit instances mode
